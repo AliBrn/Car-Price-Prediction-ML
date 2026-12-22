@@ -27,8 +27,8 @@ Uygulamadaki Random Forest modeli araç markasını da kullanır. 5 katlı çapr
 ## 🚀 Nasıl Çalıştırılır?
 
 ```bash
-git clone https://github.com/AliBrn/car-price-prediction-ml-.git
-cd car-price-prediction-ml-
+git clone https://github.com/AliBrn/Car-Price-Prediction-ML.git
+cd Car-Price-Prediction-ML
 pip install -r Cars/requirements.txt
 streamlit run Cars/app.py
 ```
